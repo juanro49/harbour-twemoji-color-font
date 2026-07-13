@@ -1,0 +1,17 @@
+# Directorios de construcción
+build/
+RPMS/
+.sfdk/
+
+# Entornos virtuales
+.venv_build/
+__pycache__/
+
+# Archivos de salida final
+*.ttf
+
+# Archivos de la IDE
+.idea/
+*.ttx
+*.log
+*.pid

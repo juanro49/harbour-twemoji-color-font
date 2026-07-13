@@ -1,0 +1,6 @@
+[submodule "twemoji"]
+	path = twemoji
+	url = https://github.com/jdecked/twemoji.git
+[submodule "scfbuild_tool"]
+	path = scfbuild_tool
+	url = https://github.com/13rac1/scfbuild.git
